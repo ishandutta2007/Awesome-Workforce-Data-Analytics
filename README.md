@@ -81,37 +81,37 @@ The global workforce and people analytics market is estimated at **$2.7B–$2.9B
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-grade open-source BI platform with SQL Lab for complex queries, ideal for building custom HR data warehouses and dashboards on top of PostgreSQL or ClickHouse.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Self-service BI tool suited for non-technical HR users who need simple questions, cohort views, and workforce dashboards without writing SQL.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Comprehensive open-source HRMS covering employee lifecycle, attendance, leave, payroll, and performance management; serves as the employee data foundation for building custom workforce analytics on top of its schema.
 
-- **[dabeng/OrgChart](https://github.com/dabeng/OrgChart)** [![GitHub stars](https://img.shields.io/github/stars/dabeng/OrgChart?style=social&color=white)](https://github.com/dabeng/OrgChart/stargazers)  
+- **[dabeng/OrgChart](https://github.com/dabeng/OrgChart)** [![GitHub_Stars](https://img.shields.io/github/stars/dabeng/OrgChart?style=social&color=white)](https://github.com/dabeng/OrgChart/stargazers)  
   JavaScript organization chart plugin for visualizing reporting structures, span of control, and headcount distribution.
 
-- **[Horilla HR](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HR](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   Modern open-source HR software with employee directory, attendance, leave tracking, performance appraisals, and Docker deployment; provides a clean data layer for downstream analytics.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HRIS offering personnel information management, leave, time tracking, and reporting modules for structured workforce data collection.
 
-- **[KANTOR](https://github.com/kana-consultant/kantor)** [![GitHub stars](https://img.shields.io/github/stars/kana-consultant/kantor?style=social&color=white)](https://github.com/kana-consultant/kantor/stargazers)  
+- **[KANTOR](https://github.com/kana-consultant/kantor)** [![GitHub_Stars](https://img.shields.io/github/stars/kana-consultant/kantor?style=social&color=white)](https://github.com/kana-consultant/kantor/stargazers)  
   All-in-one internal company platform with HRIS module covering employee management, encrypted compensation tracking (AES-256-GCM), subscription cost aggregation, and audit logging; multi-tenant with PostgreSQL Row-Level Security.
 
-- **[employee-performance-analytics-ml](https://github.com/galafis/employee-performance-analytics-ml)** [![GitHub stars](https://img.shields.io/github/stars/galafis/employee-performance-analytics-ml?style=social&color=white)](https://github.com/galafis/employee-performance-analytics-ml/stargazers)  
+- **[employee-performance-analytics-ml](https://github.com/galafis/employee-performance-analytics-ml)** [![GitHub_Stars](https://img.shields.io/github/stars/galafis/employee-performance-analytics-ml?style=social&color=white)](https://github.com/galafis/employee-performance-analytics-ml/stargazers)  
   End-to-end Python analytics platform with 9-Box talent grid (McKinsey performance × potential matrix), KMeans clustering for employee archetypes, XGBoost/Random Forest ensemble for performance prediction, SHAP explainability, and DoWhy causal inference; FastAPI + Streamlit stack.
 
-- **[hr-analytics-attrition-chatbot](https://github.com/tonumayworkspace-creator/hr-analytics-attrition-chatbot)** [![GitHub stars](https://img.shields.io/github/stars/tonumayworkspace-creator/hr-analytics-attrition-chatbot?style=social&color=white)](https://github.com/tonumayworkspace-creator/hr-analytics-attrition-chatbot/stargazers)  
+- **[hr-analytics-attrition-chatbot](https://github.com/tonumayworkspace-creator/hr-analytics-attrition-chatbot)** [![GitHub_Stars](https://img.shields.io/github/stars/tonumayworkspace-creator/hr-analytics-attrition-chatbot?style=social&color=white)](https://github.com/tonumayworkspace-creator/hr-analytics-attrition-chatbot/stargazers)  
   Streamlit-based HR dashboard with Power BI–style visual analytics, ML attrition prediction (logistic regression), employee engagement/risk profiles, and a ChatGPT-powered HR assistant for natural-language insights; SQLite backend with Altair visualizations.
 
-- **[Talent Insights Platform](https://github.com/dipeshrayg/2026-06-17-talent-insights-platform)** [![GitHub stars](https://img.shields.io/github/stars/dipeshrayg/2026-06-17-talent-insights-platform?style=social&color=white)](https://github.com/dipeshrayg/2026-06-17-talent-insights-platform/stargazers)  
+- **[Talent Insights Platform](https://github.com/dipeshrayg/2026-06-17-talent-insights-platform)** [![GitHub_Stars](https://img.shields.io/github/stars/dipeshrayg/2026-06-17-talent-insights-platform?style=social&color=white)](https://github.com/dipeshrayg/2026-06-17-talent-insights-platform/stargazers)  
   Single-page workforce analytics and forecasting dashboard built with HTML/CSS/JS and Chart.js; includes department filtering, a staffing-level slider (50%–200%) that dynamically updates forecast charts, and client-side routing.
 
-- **[HR Analytics – Predicting Employee Turnover (R)](https://github.com/paulbeduosei/HR-Analytics-Predicting-Employee-Turnover-In-R)** [![GitHub stars](https://img.shields.io/github/stars/paulbeduosei/HR-Analytics-Predicting-Employee-Turnover-In-R?style=social&color=white)](https://github.com/paulbeduosei/HR-Analytics-Predicting-Employee-Turnover-In-R/stargazers)  
+- **[HR Analytics – Predicting Employee Turnover (R)](https://github.com/paulbeduosei/HR-Analytics-Predicting-Employee-Turnover-In-R)** [![GitHub_Stars](https://img.shields.io/github/stars/paulbeduosei/HR-Analytics-Predicting-Employee-Turnover-In-R?style=social&color=white)](https://github.com/paulbeduosei/HR-Analytics-Predicting-Employee-Turnover-In-R/stargazers)  
   Logistic regression model achieving 93.35% accuracy on turnover prediction using employee records, performance ratings, and manager surveys; includes feature engineering (tenure, compa-ratio, job hop index), risk segmentation, and ROI analysis of retention interventions.
 
 
@@ -173,3 +173,12 @@ If you'd like to support my open-source work further, you can [☕ Buy me a coff
 **Made for HR analysts, people-ops teams, data engineers, and developers building transparent, self-hostable workforce analytics systems.**  
 
 Let's make workforce data analytics more open, auditable, and employee-centric. 🚀
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Workforce-Data-Analytics&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Workforce-Data-Analytics_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Workforce-Data-Analytics_growth.svg">
+  </picture>
+</a>
